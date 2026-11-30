@@ -9915,6 +9915,14 @@
   ],
   "reports": []
  },
+ "moderation_ratings": {
+  "appeals": [],
+  "counts": {
+   "appeals": 0,
+   "ratings": 0
+  },
+  "ratings": []
+ },
  "rechecked": "2026-11-30",
  "released": [
   {
