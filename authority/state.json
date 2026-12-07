@@ -13065,6 +13065,93 @@
      }
     ]
    }
+  },
+  {
+   "signatures": [
+    {
+     "keyid": "684fbc12dbe9365b91bce2db00c9ba1bba8ad98f0dbfbdebd20b2b1da17763f5",
+     "sig": "lbQlVmQARNCGH3cX0iFYpwTF+gLRdS/KMnMAKKOWy0NQgmGjvpF1MLs+Wl/G1DBOQF2Swq8S3llcvKDCXq+dBg=="
+    }
+   ],
+   "signed": {
+    "artifact_length": 81264,
+    "artifact_sha256": "4e7e9110b286c13f680c925dca06cf81172a8d1516ec26762278b584c229c55a",
+    "dependencies": {},
+    "evidence_sha256": "b314ba4e6b5e998cbcc19afc263b8c9e446dd1af4649ba4393f1a3aa52ee6ddc",
+    "expires": 1799265612,
+    "issued_at": 1796677212,
+    "metadata": {
+     "banner": {
+      "path": "assets/banner.png",
+      "sha256": "0827c382b4353751c4cecb3f69a82e0a2bbde747532e09938caf673e20f0553b"
+     },
+     "category": "writing",
+     "icon": {
+      "path": "assets/icon.png",
+      "sha256": "fb9425ddb6f6385cd27454881756da01fa9517a945703d9ba98c3a9ddaac6c28"
+     },
+     "id": "vool-team/social-post-drafts",
+     "kind": "skill",
+     "languages": [
+      "en"
+     ],
+     "license": "MIT",
+     "release_notes": "Better wording for when VOOL picks this skill. Adds a full description for the store page.",
+     "source": {
+      "namespace": "vool-team",
+      "upload_id": "6397fd8df4f8937518efded84f3da588"
+     },
+     "subcategory": "social-posts",
+     "summary": "Turn your idea or update into three short post drafts of different lengths.",
+     "title": "Social post drafts",
+     "version": "1.0.2"
+    },
+    "native_digest": "acb1cd4f2a0298dfc754494f34816e941ff79953c031dd7c3506ef89a5673207",
+    "native_rule_review": {
+     "conflicts": [],
+     "obeys_native_rules": true,
+     "overlaps": []
+    },
+    "plugin_id": "registry-5e2744f563bacb3674de7d3d",
+    "policy_sha256": "0ca1097b0040d0855c0bc02675a611d091f5e9b2bd24b8142fd1cf8f130576d1",
+    "publication": {
+     "artifact_sha256": "4e7e9110b286c13f680c925dca06cf81172a8d1516ec26762278b584c229c55a",
+     "service": "skill-codex"
+    },
+    "schema": "vool.registry.admission.v1",
+    "targets": [
+     {
+      "commit": "b0a340436392aa0df0e50f3563baea5f495133d0",
+      "platform": "macos-arm64",
+      "version": "0.8.0-beta"
+     },
+     {
+      "commit": "b0a340436392aa0df0e50f3563baea5f495133d0",
+      "platform": "macos-x86_64",
+      "version": "0.8.0-beta"
+     },
+     {
+      "commit": "8af687ca5ce62882dbca48c8a26ba0d596ace5f1",
+      "platform": "macos-arm64",
+      "version": "0.7.7-beta"
+     },
+     {
+      "commit": "8af687ca5ce62882dbca48c8a26ba0d596ace5f1",
+      "platform": "macos-x86_64",
+      "version": "0.7.7-beta"
+     },
+     {
+      "commit": "411efdb204e371b6693d8727e9e29aefbd4fddf8",
+      "platform": "macos-arm64",
+      "version": "0.7.6-beta"
+     },
+     {
+      "commit": "411efdb204e371b6693d8727e9e29aefbd4fddf8",
+      "platform": "macos-x86_64",
+      "version": "0.7.6-beta"
+     }
+    ]
+   }
   }
  ],
  "epoch": 55,
