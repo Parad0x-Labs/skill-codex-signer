@@ -11047,9 +11047,99 @@
      }
     ]
    }
+  },
+  {
+   "signatures": [
+    {
+     "keyid": "684fbc12dbe9365b91bce2db00c9ba1bba8ad98f0dbfbdebd20b2b1da17763f5",
+     "sig": "Nl7bcWiA6SKdimMBrqAc/VmCMN0i0Mt/aM6Zr4y3SOAmo+KS1hoA8kTPR+czqS/D/iu1CnFdOPpswmpuqwpHCQ=="
+    }
+   ],
+   "signed": {
+    "artifact_length": 84410,
+    "artifact_sha256": "8cb7ee109e8e57ba6e9feddcf1a0a733ce47135f3eeead31a85f5da06413921f",
+    "dependencies": {},
+    "evidence_sha256": "2741423c9c704df72e02a23d3e077313e73a38eff8fd739ced2c1d1d50d0a684",
+    "expires": 1799263894,
+    "issued_at": 1796675494,
+    "metadata": {
+     "banner": {
+      "path": "assets/banner.png",
+      "sha256": "ff1612d04ce38308ba9a6142f032683619979253a6ee1157731125d9fd6249a8"
+     },
+     "category": "personal-home",
+     "icon": {
+      "path": "assets/icon.png",
+      "sha256": "87590cac361e786ffaa3d93627e7269d785494ee90b090ee554082c91361cee4"
+     },
+     "id": "vool-team/formal-request-letter",
+     "kind": "skill",
+     "languages": [
+      "en"
+     ],
+     "license": "MIT",
+     "release_notes": "Better wording for when VOOL picks this skill. Adds a full description for the store page.",
+     "source": {
+      "namespace": "vool-team",
+      "upload_id": "9c192e6400fb5d9dd3f4b451a2b79e13"
+     },
+     "subcategory": "paperwork-admin",
+     "summary": "Write a clear, polite letter to a landlord, insurer, school or service asking for what you need.",
+     "title": "Formal request letter",
+     "version": "1.0.2"
+    },
+    "native_digest": "9fdc4c4eef0a1c21f349c431eef09f683805b4e5d0bdd59f94584c04be4970fb",
+    "native_rule_review": {
+     "conflicts": [],
+     "obeys_native_rules": true,
+     "overlaps": [
+      "approval",
+      "spending"
+     ]
+    },
+    "plugin_id": "registry-eeea3ca2b675ec19cbf94461",
+    "policy_sha256": "0ca1097b0040d0855c0bc02675a611d091f5e9b2bd24b8142fd1cf8f130576d1",
+    "publication": {
+     "artifact_sha256": "8cb7ee109e8e57ba6e9feddcf1a0a733ce47135f3eeead31a85f5da06413921f",
+     "service": "skill-codex"
+    },
+    "schema": "vool.registry.admission.v1",
+    "targets": [
+     {
+      "commit": "b0a340436392aa0df0e50f3563baea5f495133d0",
+      "platform": "macos-arm64",
+      "version": "0.8.0-beta"
+     },
+     {
+      "commit": "b0a340436392aa0df0e50f3563baea5f495133d0",
+      "platform": "macos-x86_64",
+      "version": "0.8.0-beta"
+     },
+     {
+      "commit": "8af687ca5ce62882dbca48c8a26ba0d596ace5f1",
+      "platform": "macos-arm64",
+      "version": "0.7.7-beta"
+     },
+     {
+      "commit": "8af687ca5ce62882dbca48c8a26ba0d596ace5f1",
+      "platform": "macos-x86_64",
+      "version": "0.7.7-beta"
+     },
+     {
+      "commit": "411efdb204e371b6693d8727e9e29aefbd4fddf8",
+      "platform": "macos-arm64",
+      "version": "0.7.6-beta"
+     },
+     {
+      "commit": "411efdb204e371b6693d8727e9e29aefbd4fddf8",
+      "platform": "macos-x86_64",
+      "version": "0.7.6-beta"
+     }
+    ]
+   }
   }
  ],
- "epoch": 53,
+ "epoch": 54,
  "marks": {
   "curation": {
    "approved_pictures": [
