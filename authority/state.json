@@ -10960,6 +10960,93 @@
      }
     ]
    }
+  },
+  {
+   "signatures": [
+    {
+     "keyid": "684fbc12dbe9365b91bce2db00c9ba1bba8ad98f0dbfbdebd20b2b1da17763f5",
+     "sig": "fdf6Kk3OF3j3Hq/lWhczXBmrIt1Fl54RdirS9tMXOQdRmmfNM1SOk17gGYlYz8uJd3XdJHCAS3xuw6J5X6FOCQ=="
+    }
+   ],
+   "signed": {
+    "artifact_length": 81760,
+    "artifact_sha256": "0c04ebd0c39981a7d8130e1f56a046d82fdd946319a47250f49056f9e4fbebbb",
+    "dependencies": {},
+    "evidence_sha256": "9f7ae9aa8ac1d23352fd32e9a5a3873719e3de48780698d5d13b9d4c9955a17e",
+    "expires": 1799263891,
+    "issued_at": 1796675491,
+    "metadata": {
+     "banner": {
+      "path": "assets/banner.png",
+      "sha256": "b8365c626a77eea26d96a3eacf8992479576fd9fdfd3ee9ca23157b9b481e58c"
+     },
+     "category": "business",
+     "icon": {
+      "path": "assets/icon.png",
+      "sha256": "8a54940abf8204b0c2e9edd8e22d9399754c6c9a7b32b4513cce9a79bc6c5269"
+     },
+     "id": "vool-team/follow-up-planner",
+     "kind": "skill",
+     "languages": [
+      "en"
+     ],
+     "license": "MIT",
+     "release_notes": "Better wording for when VOOL picks this skill. Adds a full description for the store page.",
+     "source": {
+      "namespace": "vool-team",
+      "upload_id": "4b8c3280c2b1ba073a5c3fa003a8b3d9"
+     },
+     "subcategory": "sales-outreach",
+     "summary": "Turn your call or meeting notes into next steps and a polite follow-up sequence.",
+     "title": "Follow-up planner",
+     "version": "1.0.2"
+    },
+    "native_digest": "cfd153e70ec824f26c5fe306b25f596ba8ff00803527c41c67d94b40bb360b7d",
+    "native_rule_review": {
+     "conflicts": [],
+     "obeys_native_rules": true,
+     "overlaps": []
+    },
+    "plugin_id": "registry-6ac9fe5e4120186978b67bb6",
+    "policy_sha256": "0ca1097b0040d0855c0bc02675a611d091f5e9b2bd24b8142fd1cf8f130576d1",
+    "publication": {
+     "artifact_sha256": "0c04ebd0c39981a7d8130e1f56a046d82fdd946319a47250f49056f9e4fbebbb",
+     "service": "skill-codex"
+    },
+    "schema": "vool.registry.admission.v1",
+    "targets": [
+     {
+      "commit": "b0a340436392aa0df0e50f3563baea5f495133d0",
+      "platform": "macos-arm64",
+      "version": "0.8.0-beta"
+     },
+     {
+      "commit": "b0a340436392aa0df0e50f3563baea5f495133d0",
+      "platform": "macos-x86_64",
+      "version": "0.8.0-beta"
+     },
+     {
+      "commit": "8af687ca5ce62882dbca48c8a26ba0d596ace5f1",
+      "platform": "macos-arm64",
+      "version": "0.7.7-beta"
+     },
+     {
+      "commit": "8af687ca5ce62882dbca48c8a26ba0d596ace5f1",
+      "platform": "macos-x86_64",
+      "version": "0.7.7-beta"
+     },
+     {
+      "commit": "411efdb204e371b6693d8727e9e29aefbd4fddf8",
+      "platform": "macos-arm64",
+      "version": "0.7.6-beta"
+     },
+     {
+      "commit": "411efdb204e371b6693d8727e9e29aefbd4fddf8",
+      "platform": "macos-x86_64",
+      "version": "0.7.6-beta"
+     }
+    ]
+   }
   }
  ],
  "epoch": 53,
