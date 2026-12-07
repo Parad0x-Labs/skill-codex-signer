@@ -9815,6 +9815,93 @@
      }
     ]
    }
+  },
+  {
+   "signatures": [
+    {
+     "keyid": "684fbc12dbe9365b91bce2db00c9ba1bba8ad98f0dbfbdebd20b2b1da17763f5",
+     "sig": "PuvlgaPAad/SCw0xrYpEtooD03bT/RtImcxNGXMFCpM66MzjfVGd02hHOHGrE6Uj+Q58PVhjDtbRn+lcHdhsCg=="
+    }
+   ],
+   "signed": {
+    "artifact_length": 86735,
+    "artifact_sha256": "e32e13395374506ab7ebc2c1ac0abe1192dacc96831a754d1f54c3a3e11d4169",
+    "dependencies": {},
+    "evidence_sha256": "7fd952afd4df85b5ecbffa69bc6921c076582daed0c7b5c61e8bc457a28e8347",
+    "expires": 1799263854,
+    "issued_at": 1796675454,
+    "metadata": {
+     "banner": {
+      "path": "assets/banner.png",
+      "sha256": "6a39ec7b0676b11987559b3277f558a599588cf41ed2616a575d56767ff219b8"
+     },
+     "category": "coding",
+     "icon": {
+      "path": "assets/icon.png",
+      "sha256": "4ba7035da08f1d9deb3ff83c4c4ea68e57146565dfca19fa693f0fea9486fb13"
+     },
+     "id": "vool-team/bug-report-writer",
+     "kind": "skill",
+     "languages": [
+      "en"
+     ],
+     "license": "MIT",
+     "release_notes": "Better wording for when VOOL picks this skill. Adds a full description for the store page.",
+     "source": {
+      "namespace": "vool-team",
+      "upload_id": "a36e5f7430f90d2b01884d9daeb721e4"
+     },
+     "subcategory": "debugging",
+     "summary": "Turn a problem description and error output into a clear, reproducible bug report.",
+     "title": "Bug report writer",
+     "version": "1.0.2"
+    },
+    "native_digest": "0afcca0fc4a8e2f26a978b075c32ba573b6531e4daf16535c12e2730c9e1e3f5",
+    "native_rule_review": {
+     "conflicts": [],
+     "obeys_native_rules": true,
+     "overlaps": []
+    },
+    "plugin_id": "registry-3f737439aa6f3e422843062d",
+    "policy_sha256": "0ca1097b0040d0855c0bc02675a611d091f5e9b2bd24b8142fd1cf8f130576d1",
+    "publication": {
+     "artifact_sha256": "e32e13395374506ab7ebc2c1ac0abe1192dacc96831a754d1f54c3a3e11d4169",
+     "service": "skill-codex"
+    },
+    "schema": "vool.registry.admission.v1",
+    "targets": [
+     {
+      "commit": "b0a340436392aa0df0e50f3563baea5f495133d0",
+      "platform": "macos-arm64",
+      "version": "0.8.0-beta"
+     },
+     {
+      "commit": "b0a340436392aa0df0e50f3563baea5f495133d0",
+      "platform": "macos-x86_64",
+      "version": "0.8.0-beta"
+     },
+     {
+      "commit": "8af687ca5ce62882dbca48c8a26ba0d596ace5f1",
+      "platform": "macos-arm64",
+      "version": "0.7.7-beta"
+     },
+     {
+      "commit": "8af687ca5ce62882dbca48c8a26ba0d596ace5f1",
+      "platform": "macos-x86_64",
+      "version": "0.7.7-beta"
+     },
+     {
+      "commit": "411efdb204e371b6693d8727e9e29aefbd4fddf8",
+      "platform": "macos-arm64",
+      "version": "0.7.6-beta"
+     },
+     {
+      "commit": "411efdb204e371b6693d8727e9e29aefbd4fddf8",
+      "platform": "macos-x86_64",
+      "version": "0.7.6-beta"
+     }
+    ]
+   }
   }
  ],
  "epoch": 53,
