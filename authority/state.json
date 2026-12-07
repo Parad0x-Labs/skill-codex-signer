@@ -9549,6 +9549,95 @@
      }
     ]
    }
+  },
+  {
+   "signatures": [
+    {
+     "keyid": "684fbc12dbe9365b91bce2db00c9ba1bba8ad98f0dbfbdebd20b2b1da17763f5",
+     "sig": "zc/kt/AYHnzILMzE8Z4RbUlY1bwtghgj3Jzvr7M4EgiG8Su+T2lL9SsG+wijE5/xhQZoyt6obsyIjNiGG1/TAQ=="
+    }
+   ],
+   "signed": {
+    "artifact_length": 86942,
+    "artifact_sha256": "0a27b04c79175000c16df86a663f767dd4a8fe4499b7e7f85f0cd64754983042",
+    "dependencies": {},
+    "evidence_sha256": "3ac2bdd4743af0f9834e0182aadd99873491d98a9d483b1a17833141d58cb26d",
+    "expires": 1799263846,
+    "issued_at": 1796675446,
+    "metadata": {
+     "banner": {
+      "path": "assets/banner.png",
+      "sha256": "99612370f0ca89b0f5e694a8031c4419c027732b3b6363cb85a23103e96b109b"
+     },
+     "category": "writing",
+     "icon": {
+      "path": "assets/icon.png",
+      "sha256": "f79c2c26e414ffa35b65c0d8d061265ac4a937cddc3339b6f676886ae41a818d"
+     },
+     "id": "vool-team/blog-post-builder",
+     "kind": "skill",
+     "languages": [
+      "en"
+     ],
+     "license": "MIT",
+     "release_notes": "Better wording for when VOOL picks this skill. Adds a full description for the store page.",
+     "source": {
+      "namespace": "vool-team",
+      "upload_id": "237127ba961d38d33e87f984079e5b50"
+     },
+     "subcategory": "articles-blogs",
+     "summary": "Turn your points and notes into a structured blog post: outline first, then a full draft in your voice.",
+     "title": "Blog post builder",
+     "version": "1.0.2"
+    },
+    "native_digest": "d50194b762cbae3abe389d0adde7561640571ae9154cba8bfa8831ebe65c18c6",
+    "native_rule_review": {
+     "conflicts": [],
+     "obeys_native_rules": true,
+     "overlaps": [
+      "approval"
+     ]
+    },
+    "plugin_id": "registry-0fde7f45d2f07f1a2a1eb6b4",
+    "policy_sha256": "0ca1097b0040d0855c0bc02675a611d091f5e9b2bd24b8142fd1cf8f130576d1",
+    "publication": {
+     "artifact_sha256": "0a27b04c79175000c16df86a663f767dd4a8fe4499b7e7f85f0cd64754983042",
+     "service": "skill-codex"
+    },
+    "schema": "vool.registry.admission.v1",
+    "targets": [
+     {
+      "commit": "b0a340436392aa0df0e50f3563baea5f495133d0",
+      "platform": "macos-arm64",
+      "version": "0.8.0-beta"
+     },
+     {
+      "commit": "b0a340436392aa0df0e50f3563baea5f495133d0",
+      "platform": "macos-x86_64",
+      "version": "0.8.0-beta"
+     },
+     {
+      "commit": "8af687ca5ce62882dbca48c8a26ba0d596ace5f1",
+      "platform": "macos-arm64",
+      "version": "0.7.7-beta"
+     },
+     {
+      "commit": "8af687ca5ce62882dbca48c8a26ba0d596ace5f1",
+      "platform": "macos-x86_64",
+      "version": "0.7.7-beta"
+     },
+     {
+      "commit": "411efdb204e371b6693d8727e9e29aefbd4fddf8",
+      "platform": "macos-arm64",
+      "version": "0.7.6-beta"
+     },
+     {
+      "commit": "411efdb204e371b6693d8727e9e29aefbd4fddf8",
+      "platform": "macos-x86_64",
+      "version": "0.7.6-beta"
+     }
+    ]
+   }
   }
  ],
  "epoch": 53,
