@@ -9803,14 +9803,23 @@
     }
    ],
    "editors_picks": [],
-   "featured": [],
-   "official_namespaces": [],
+   "featured": [
+    "vool-team/bill-explainer",
+    "vool-team/account-safety-plan",
+    "vool-team/budget-from-spending"
+   ],
+   "official_namespaces": [
+    "vool-team"
+   ],
    "reviewers": {},
    "reviews": [],
    "schema": "vool.registry.curation.v1"
   },
-  "highlighted": [],
-  "sequence": 3,
+  "highlighted": [
+   "vool-team/blog-post-builder",
+   "vool-team/brand-kit-ideas"
+  ],
+  "sequence": 4,
   "suspended": [],
   "teams": {
    "vool-team": [
@@ -9819,6 +9828,7 @@
   },
   "tested": []
  },
+ "marks_unsent": true,
  "moderation": {
   "comments": [],
   "counts": {
