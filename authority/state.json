@@ -14421,7 +14421,7 @@
   },
   "ratings": []
  },
- "rechecked": "2026-12-07",
+ "rechecked": "2026-12-08",
  "released": [
   {
    "commit": "b0a340436392aa0df0e50f3563baea5f495133d0",
@@ -14454,7 +14454,7 @@
    "version": "0.7.6-beta"
   }
  ],
- "releases_checked": "2026-12-07",
+ "releases_checked": "2026-12-08",
  "removed": [],
  "revoked": [],
  "targets": [
