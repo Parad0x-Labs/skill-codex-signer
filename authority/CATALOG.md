@@ -33,6 +33,7 @@ Automatic compatibility and known-threat checks can miss malicious behavior. Com
 | vool-team/image-prompt-builder | 1.0.2 | creative / image-prompts | 0 | 0 |  |
 | vool-team/invoice-writer | 1.0.2 | money-crypto / invoices-receipts | 0 | 0 |  |
 | vool-team/job-post-writer | 1.0.2 | business / hiring | 0 | 0 |  |
+| vool-team/kalshi-polymarket-locker | 1.0.0 | money-crypto / market-data | 0 | 0 |  |
 | vool-team/meal-plan-from-pantry | 1.0.2 | personal-home / food-recipes | 0 | 0 |  |
 | vool-team/meeting-agenda | 1.0.2 | productivity / meetings | 0 | 0 |  |
 | vool-team/newsletter-writer | 1.0.2 | writing / articles-blogs | 0 | 0 |  |
