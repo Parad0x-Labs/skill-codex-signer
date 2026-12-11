@@ -14413,7 +14413,7 @@
   "counts": {
    "comments": 0,
    "paused": 0,
-   "pictures": 12,
+   "pictures": 14,
    "reports": 0
   },
   "pictures": [
@@ -14444,6 +14444,20 @@
     "kind": "banner",
     "sha256": "44358a5d8c3bb68e4e51f187b6c2830f102a80204dcdbe54a1916ea771200696",
     "version": "1.0.1"
+   },
+   {
+    "artifact_sha256": "faf70b18a96aefbe33cc3f2832c2fd77ae213f4cec44593d95a42e7d2f33c646",
+    "id": "vool-team/kalshi-polymarket-locker",
+    "kind": "icon",
+    "sha256": "d655be0016ce2780d375295746d524bb83fe0ccb59cbac0cd10237f184dcef44",
+    "version": "1.0.0"
+   },
+   {
+    "artifact_sha256": "faf70b18a96aefbe33cc3f2832c2fd77ae213f4cec44593d95a42e7d2f33c646",
+    "id": "vool-team/kalshi-polymarket-locker",
+    "kind": "banner",
+    "sha256": "07e275b4bc25ac14520458655656953accaaa7c1b41ac62d587244affcf1838c",
+    "version": "1.0.0"
    },
    {
     "artifact_sha256": "30a6f2d627de5e0d73b37c5109cbeb3ff36c68e544e134f39e07b6d31db22e5c",
@@ -14512,7 +14526,7 @@
   },
   "ratings": []
  },
- "rechecked": "2026-12-10",
+ "rechecked": "2026-12-11",
  "released": [
   {
    "commit": "54bbd26834ca3b91892f4474ded1cb661bd7794b",
@@ -14545,7 +14559,7 @@
    "version": "0.7.7-beta"
   }
  ],
- "releases_checked": "2026-12-10",
+ "releases_checked": "2026-12-11",
  "removed": [],
  "revoked": [],
  "targets": [
