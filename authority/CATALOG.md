@@ -10,13 +10,13 @@ Automatic compatibility and known-threat checks can miss malicious behavior. Com
 | vool-team/bill-explainer | 1.0.2 | personal-home / paperwork-admin | 0 | 0 | Featured |
 | vool-team/blog-post-builder | 1.0.2 | writing / articles-blogs | 0 | 0 |  |
 | vool-team/brand-kit-ideas | 1.0.2 | creative / design-ideas | 0 | 0 |  |
-| vool-team/budget-from-spending | 1.0.2 | money-crypto / budgeting | 0 | 0 | Featured |
+| vool-team/budget-from-spending | 1.0.2 | money-crypto / budgeting | 0 | 1 | Featured |
 | vool-team/bug-report-writer | 1.0.2 | coding / debugging | 0 | 0 |  |
 | vool-team/build-log-reader | 1.0.2 | coding / scripts-devops | 0 | 0 |  |
 | vool-team/buying-checklist | 1.0.2 | personal-home / shopping | 0 | 0 |  |
 | vool-team/chart-picker | 1.0.3 | data-analysis / charts | 0 | 0 |  |
 | vool-team/chore-rota | 1.0.2 | personal-home / family-home | 0 | 0 |  |
-| vool-team/claim-check | 1.0.3 | research-learning / fact-checking | 0 | 0 |  |
+| vool-team/claim-check | 1.0.3 | research-learning / fact-checking | 0 | 1 |  |
 | vool-team/code-review-notes | 1.0.1 | coding / code-review | 0 | 0 |  |
 | vool-team/command-explainer | 1.0.2 | automation / system-helpers | 0 | 0 |  |
 | vool-team/contract-summary | 1.0.2 | business / contracts-documents | 0 | 0 |  |
@@ -37,7 +37,7 @@ Automatic compatibility and known-threat checks can miss malicious behavior. Com
 | vool-team/meal-plan-from-pantry | 1.0.2 | personal-home / food-recipes | 0 | 0 |  |
 | vool-team/meeting-agenda | 1.0.2 | productivity / meetings | 0 | 0 |  |
 | vool-team/newsletter-writer | 1.0.2 | writing / articles-blogs | 0 | 0 |  |
-| vool-team/notes-to-actions | 1.0.2 | productivity / notes-summaries | 0 | 0 |  |
+| vool-team/notes-to-actions | 1.0.2 | productivity / notes-summaries | 0 | 1 |  |
 | vool-team/outreach-writer | 1.0.2 | business / sales-outreach | 0 | 0 |  |
 | vool-team/plain-explainer | 1.0.2 | research-learning / reading | 0 | 0 |  |
 | vool-team/price-data-reader | 1.0.2 | money-crypto / market-data | 0 | 0 |  |
@@ -53,7 +53,7 @@ Automatic compatibility and known-threat checks can miss malicious behavior. Com
 | vool-team/slide-design-plan | 1.0.2 | creative / design-ideas | 0 | 0 |  |
 | vool-team/social-post-drafts | 1.0.2 | writing / social-posts | 0 | 0 |  |
 | vool-team/song-lyrics-starter | 1.0.2 | creative / music-audio | 0 | 0 |  |
-| vool-team/sql-explainer | 1.0.2 | coding / data-sql | 0 | 0 |  |
+| vool-team/sql-explainer | 1.0.2 | coding / data-sql | 0 | 1 |  |
 | vool-team/study-flashcards | 1.0.2 | research-learning / study-tutoring | 0 | 0 |  |
 | vool-team/tax-notes-organizer | 1.0.2 | money-crypto / tax-notes | 0 | 0 |  |
 | vool-team/transaction-explainer | 1.0.3 | money-crypto / wallet-explained | 0 | 0 |  |
